@@ -1,0 +1,11 @@
+# configs/rewards.yaml
+# Multi-objective reward weights are time/state dependent.
+
+weights:
+  external: 0.4
+  homeostatic: 0.4
+  social: 0.2
+
+potential_shaping:
+  enabled: true
+  gamma: 0.99

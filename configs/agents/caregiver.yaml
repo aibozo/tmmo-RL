@@ -1,0 +1,23 @@
+# Caregiver care-plan used by python.agents.policies.CaregiverPolicy
+care_plan:
+  status_interval: 5
+  drive_resource_map:
+    hunger: FOOD
+    thirst: WATER
+    temperature: FUEL
+  dependents:
+    - agent_id: INFANT_ALPHA
+      drive_thresholds:
+        hunger: 0.55
+        thirst: 0.60
+        temperature: 0.40
+      rendezvous: [0, 0]
+      escort_radius: 4
+      gather_qty: 3
+    - agent_id: CHILD_BETA
+      drive_thresholds:
+        hunger: 0.45
+        thirst: 0.55
+      rendezvous: [2, -1]
+      escort_radius: 3
+      gather_qty: 2

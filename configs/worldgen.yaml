@@ -1,0 +1,27 @@
+# configs/worldgen.yaml
+seed: 42
+size:
+  width: 64
+  height: 64
+
+resources:
+  WOOD:
+    patches: 20
+    regen:
+      type: logistic
+      rate: 0.02
+  FISH:
+    patches: 8
+    regen:
+      type: linear
+      rate: 0.01
+  IRON_ORE:
+    patches: 10
+    regen:
+      type: none
+
+buildings:
+  FURNACE:
+    recipe:
+      IRON_ORE: 2
+      WOOD: 4

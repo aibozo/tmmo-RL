@@ -1,0 +1,31 @@
+# configs/drives.yaml
+# Homeostatic drives: set-points in [0,1], decay per tick, and coupling to decision style
+
+drives:
+  hunger:
+    set_point: 0.8
+    decay: 0.01
+    restore_per_food: 0.25
+  thirst:
+    set_point: 0.8
+    decay: 0.015
+    restore_per_water: 0.3
+  temperature:
+    set_point: 0.7
+    decay: 0.005
+    cold_damage_threshold: 0.3
+  fatigue:
+    set_point: 0.6
+    decay: 0.02
+    restore_per_rest: 0.4
+  social:
+    set_point: 0.5
+    decay: 0.005
+    restore_per_interaction: 0.2
+
+# Internal→decision coupling (example defaults)
+decision_coupling:
+  discount_factor_min: 0.85
+  discount_factor_max: 0.99
+  exploration_temp_min: 0.7
+  exploration_temp_max: 1.3

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observation",
+  "type": "object",
+  "properties": {
+    "agent_id": {
+      "type": "string"
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "position": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        },
+        "z": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    "inventory": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer",
+            "minimum": 0
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "nearby": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "market_quotes": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "drives": {
+      "type": "object"
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "view": {
+      "type": "object",
+      "description": "camera-space summary for visualizer"
+    }
+  },
+  "required": [
+    "agent_id",
+    "tick",
+    "position",
+    "inventory",
+    "drives"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,11 @@
+# Minimal scenario wiring caregivers with dependents for deterministic e2e smoke tests.
+agents:
+  caregiver:
+    policy: CaregiverPolicy
+    config: configs/agents/caregiver.yaml
+  dependent:
+    policy: ForagerPolicy
+    persona: infant
+description: |
+  Caregiver keeps two dependents within safe drive bands, escorts wanders back to the
+  rendezvous tiles, and broadcasts status messages every 5 ticks.

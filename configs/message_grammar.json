@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "msg": { "type": "string", "pattern": "^[A-Za-z0-9 ,.!?:;\-()]{1,256}$" }
+  },
+  "required": ["msg"],
+  "additionalProperties": false
+}

@@ -1,0 +1,16 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      - id: ruff
+      - id: ruff-format
+  - repo: local
+    hooks:
+      - id: cargo-fmt
+        name: cargo fmt
+        entry: bash -lc "cargo fmt --all -- --check"
+        language: system
+      - id: cargo-clippy
+        name: cargo clippy
+        entry: bash -lc "cargo clippy --workspace -- -D warnings"
+        language: system

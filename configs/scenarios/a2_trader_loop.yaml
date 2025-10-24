@@ -1,0 +1,13 @@
+# Deterministic trader harness for price/escrow e2e tests.
+agents:
+  trader_alpha:
+    policy: TraderPolicy
+    config: configs/agents/trader.yaml
+  trader_beta:
+    policy: TraderPolicy
+    config: configs/agents/trader.yaml
+  gatherer:
+    policy: ForagerPolicy
+description: |
+  Two scripted traders maintain reserve inventories, craft planks from wood, and post market
+  offers while a gatherer feeds raw materials into the economy.

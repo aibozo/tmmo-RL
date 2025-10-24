@@ -1,0 +1,22 @@
+# Trader policy settings used by python.agents.policies.TraderPolicy
+trader:
+  resource_priority:
+    - WOOD
+    - PLANK
+    - ORE
+  reserve_levels:
+    WOOD: 12
+    PLANK: 6
+    ORE: 8
+  quote_currency: COIN
+  quote_quantity: 3
+  quote_spread: 0.15
+  crafting:
+    PLANK:
+      inputs:
+        WOOD: 2
+      output_qty: 1
+    CHARCOAL:
+      inputs:
+        WOOD: 3
+      output_qty: 2

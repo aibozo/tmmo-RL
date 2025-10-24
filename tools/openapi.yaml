@@ -1,0 +1,37 @@
+openapi: 3.0.3
+info:
+  title: osrlmmo API
+  version: 0.1.0
+servers:
+  - url: http://localhost:8080
+paths:
+  /health:
+    get:
+      summary: healthcheck
+      responses:
+        '200':
+          description: ok
+  /observe:
+    get:
+      summary: get a sample observation
+      responses:
+        '200':
+          description: observation
+  /act:
+    post:
+      summary: submit an action
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: result
+  /tick:
+    post:
+      summary: advance the world by one tick
+      responses:
+        '200':
+          description: tick
